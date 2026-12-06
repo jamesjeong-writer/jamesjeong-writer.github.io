@@ -1,0 +1,171 @@
+<!doctype html>
+<!--
+  〈내 그림자〉 10초 시험 제작 — HyperFrames 합성 템플릿
+  16:9 · 1920×1080 · 30fps · 10초
+
+  타임라인
+    0.0 ~ 5.0초  SHOT A  정면 상반신 가창 + 느린 전진(후반 줌 1.00 → 1.06)
+    5.0 ~ 10.0초 SHOT B  45도 클로즈업, 거의 정적(1.00 → 1.01)
+    0.0 ~ 10.0초 원곡 음원(보컬+반주 믹스)
+    0.4 ~ 3.6초  타이틀 「내 그림자」 · 정이헌
+    자막         하단 중앙, 최대 두 줄 (가사는 아래 data-variable-values 에서 수정)
+
+  교체할 파일 (파일명만 맞추면 그대로 작동)
+    assets/video/shot_a_front.mp4   Kling 정면 클립 (5초 이상)
+    assets/video/shot_b_45deg.mp4   Kling 45도 클립 (5초 이상)
+    assets/audio/song_10s.wav       원곡에서 자른 10초 구간
+-->
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>내 그림자 · 10초 시사본</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --stage-black: #0b0806;
+        --gold: #e8d9b8;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--stage-black);
+      }
+      #stage-bg {
+        position: absolute;
+        inset: 0;
+        background: var(--stage-black);
+      }
+      /* 줌(전진)은 시간 정보가 없는 바깥 틀에 건다. 영상 태그 자체에는 시간만 준다. */
+      .shot-frame {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+      }
+      .shot-frame video {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1920px;
+        height: 1080px;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="10"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div id="stage-bg"></div>
+
+      <!-- SHOT A · 정면 상반신 가창 (0~5초) -->
+      <div id="shot-a-frame" class="shot-frame" style="z-index: 1">
+        <video
+          id="shot-a"
+          class="clip"
+          src="assets/video/shot_a_front.mp4"
+          data-start="0"
+          data-duration="5"
+          data-media-start="0"
+          data-track-index="0"
+          muted
+          playsinline
+        ></video>
+      </div>
+
+      <!-- SHOT B · 45도 클로즈업 (5~10초)
+           크로스페이드가 필요하면: data-start="4.5" data-duration="5.5" data-media-start="0" 으로 바꾸고
+           아래 스크립트의 CROSSFADE 를 true 로. 립싱크 확인 전에는 하드 컷 유지. -->
+      <div id="shot-b-frame" class="shot-frame" style="z-index: 2">
+        <video
+          id="shot-b"
+          class="clip"
+          src="assets/video/shot_b_45deg.mp4"
+          data-start="5"
+          data-duration="5"
+          data-media-start="0"
+          data-track-index="0"
+          muted
+          playsinline
+        ></video>
+      </div>
+
+      <!-- 타이틀 -->
+      <div
+        id="title-card"
+        data-composition-id="title-card"
+        data-composition-src="compositions/title-card.html"
+        data-start="0"
+        data-duration="3.6"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        data-variable-values='{"title":"내 그림자","credit":"정이헌"}'
+        style="z-index: 3"
+      ></div>
+
+      <!-- 가사 자막 (하단 중앙, 최대 두 줄). 줄바꿈은 \n -->
+      <div
+        id="lyrics"
+        data-composition-id="lyrics"
+        data-composition-src="compositions/lyrics.html"
+        data-start="0"
+        data-duration="10"
+        data-track-index="2"
+        data-track-kind="captions"
+        data-width="1920"
+        data-height="1080"
+        data-variable-values='{
+          "line1":"[가사 1 — 0~5초 구간]\n두 번째 줄은 필요할 때만",
+          "line1Start":0.3, "line1End":4.8,
+          "line2":"[가사 2 — 5~10초 구간]",
+          "line2Start":5.2, "line2End":9.6
+        }'
+        style="z-index: 4"
+      ></div>
+
+      <!-- 원곡 음원 (보컬+반주). 영상 클립은 모두 무음, 소리는 이 트랙 하나 -->
+      <audio
+        id="song"
+        class="clip"
+        src="assets/audio/song_10s.wav"
+        data-start="0"
+        data-duration="10"
+        data-track-index="3"
+        data-volume="1"
+        data-fade-in="0.3"
+        data-fade-out="0.6"
+      ></audio>
+    </div>
+
+    <script>
+      const CROSSFADE = false; // 크로스페이드 사용 시 true (SHOT B 시간도 함께 수정)
+      const tl = gsap.timeline({ paused: true });
+
+      // SHOT A: 느린 전진 (0~5초 동안 1.00 → 1.06, 끝 상태는 클립 끝 직전에 도달)
+      tl.fromTo("#shot-a-frame", { scale: 1.0 }, { scale: 1.06, duration: 4.95, ease: "none" }, 0);
+
+      // SHOT B: 거의 정적 (숨 쉬는 정도의 미세한 줌)
+      tl.fromTo("#shot-b-frame", { scale: 1.0 }, { scale: 1.01, duration: 4.95, ease: "none" }, 5);
+
+      if (CROSSFADE) {
+        tl.fromTo("#shot-b", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power1.inOut" }, 4.5);
+      }
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
