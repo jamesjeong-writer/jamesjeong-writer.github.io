@@ -1,0 +1,26 @@
+# JJ-STUDIO 실행 설정
+# 요금(pricing)은 반드시 공식 요금표에서 확인해 채우세요. 비어 있으면(0) 유료 호출을 거부합니다.
+
+[budget]
+currency = "USD"
+daily_limit = 10.0        # 하루 누적 예상액 한도
+monthly_limit = 50.0      # 이번 달 누적 예상액 한도
+approval_over = 2.0       # 건당 예상액이 이 금액을 넘으면 --approve 없이는 실행하지 않음
+max_retries_per_job = 2   # 같은 작업 ID 재생성 허용 횟수
+
+[models]
+fal_kling_avatar = "fal-ai/kling-video/ai-avatar/v2/standard"
+gemini_video = "gemini-2.5-flash"   # 계정에서 쓸 수 있는 최신 모델로 교체
+sync_lipsync = "lipsync-2"
+
+[pricing]
+# https://fal.ai/models/fal-ai/kling-video/ai-avatar/v2/standard 의 Pricing 항목
+fal_kling_avatar_per_second = 0.0
+# https://sync.so/pricing
+sync_lipsync_per_second = 0.0
+# https://ai.google.dev/gemini-api/docs/pricing  (100만 토큰당)
+gemini_input_per_mtok = 0.0
+gemini_output_per_mtok = 0.0
+# 영상 1초당 대략적인 입력 토큰 수(기본 해상도 기준 추정치, 실제는 응답의 usage로 기록)
+gemini_tokens_per_video_second = 300
+gemini_max_output_tokens = 4096

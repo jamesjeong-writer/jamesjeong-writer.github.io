@@ -1,0 +1,4 @@
+requests>=2.31
+python-dotenv>=1.0
+google-genai>=1.0      # Gemini 영상 분석
+fal-client>=0.5        # 로컬 파일을 fal 저장소에 올릴 때만 사용

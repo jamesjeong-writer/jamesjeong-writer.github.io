@@ -1,0 +1,11 @@
+# 인증 정보 — 절대 커밋 금지
+.env
+*.token
+token*.json
+credentials*.json
+
+# 실행 기록과 작업본 (Drive/로컬에만 보관)
+logs/
+projects/*/
+outputs/
+__pycache__/
