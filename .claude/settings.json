@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx hyperframes *)",
+      "Bash(npx -y hyperframes *)",
+      "Bash(npx hyperframes@0.9.96 *)",
+      "Bash(npx -y hyperframes@0.9.96 *)"
+    ]
+  }
+}
