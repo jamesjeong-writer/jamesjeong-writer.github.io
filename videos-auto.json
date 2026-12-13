@@ -55,6 +55,12 @@
       "title": "사막에 이런 곳이? 죽은 나무부터 사하라의 눈까지, 다섯 가지 흔적"
     },
     {
+      "id": "9SYQAJ8ctBM",
+      "channel": "mood",
+      "type": "short",
+      "title": "광안대교 불빛 아래, 첼로 한 곡… 라흐마니노프 감성 아다지오"
+    },
+    {
       "id": "P0pKkA5mLZk",
       "channel": "mood",
       "type": "short",
@@ -65,12 +71,6 @@
       "channel": "mood",
       "type": "short",
       "title": "그대의 하루 끝에는 따뜻한 불빛 있기를 | 내 이름 없는 편지 · 슈베르트 감성 가곡"
-    },
-    {
-      "id": "GBhB7awQ_nU",
-      "channel": "mood",
-      "type": "short",
-      "title": "내 마음아, 누구의 소식을 기다리나 | 내 이름 없는 편지 · 슈베르트 감성 가곡"
     },
     {
       "id": "JUHTmzfNar8",
@@ -133,6 +133,12 @@
       "title": "아기 강아지가 이장님이 됐어요 🐾"
     },
     {
+      "id": "N1Ac2Z6Dpfo",
+      "channel": "hodu",
+      "type": "long",
+      "title": "아기 강아지 이장님, 김장날 고춧가루를 뒤집어썼어요 | 우리 마을 이장님은 호두 5화"
+    },
+    {
       "id": "Gy4uf0M-sq8",
       "channel": "hodu",
       "type": "long",
@@ -143,12 +149,6 @@
       "channel": "hodu",
       "type": "long",
       "title": "이장님 밥은 누가 줘? 할머니 셋의 밥 전쟁 | 우리 마을 이장님은 호두 3화"
-    },
-    {
-      "id": "iyb7-U_W_HQ",
-      "channel": "hodu",
-      "type": "long",
-      "title": "아기 강아지가 이장님이 되었어요 | 우리 마을 이장님은 호두 2화"
     }
   ]
 }
