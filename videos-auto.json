@@ -25,22 +25,22 @@
       "title": "\"나는 아내를 죽였습니다\" 질투는 어떻게 확신이 되는가 | 톨스토이 《크로이체르 소나타》"
     },
     {
+      "id": "pkX0nb0mDxg",
+      "channel": "earth",
+      "type": "short",
+      "title": "세 사람이 사라진 등대, 괴담보다 섬뜩한 공식 기록"
+    },
+    {
+      "id": "vIRbE5VFR7Q",
+      "channel": "earth",
+      "type": "short",
+      "title": "수심 2,386m 시추선 카메라에 찍힌 정체불명의 거대 생물"
+    },
+    {
       "id": "mFanLMuCelg",
       "channel": "earth",
       "type": "short",
       "title": "2,300년 전 화강암을 거울로?! 인도 바라바르 석굴의 미스터리"
-    },
-    {
-      "id": "qc0Z8kOQrzA",
-      "channel": "earth",
-      "type": "short",
-      "title": "1986년 다이버가 발견한 바닷속 피라미드? 요나구니 해저 지형"
-    },
-    {
-      "id": "5ORZq6oXPYQ",
-      "channel": "earth",
-      "type": "short",
-      "title": "페루 언덕에 뚫린 5,200개의 구멍, 정체는 거대한 계산기?"
     },
     {
       "id": "tLvndjck8pI",
@@ -73,6 +73,12 @@
       "title": "해운대 밤바다, 달빛의 선율 따라… 비올라와 첼로의 이중주 | 라흐마니노프 감성 아다지오"
     },
     {
+      "id": "4Q1Ob5ItbVM",
+      "channel": "mood",
+      "type": "long",
+      "title": "안녕, 내 사랑아… 그대에게 가지 않는 길 | 슈베르트 《겨울 나그네》 감성 남녀 듀엣 창작 가곡 · 제9곡"
+    },
+    {
       "id": "Or6s1xZ8A0k",
       "channel": "mood",
       "type": "long",
@@ -83,12 +89,6 @@
       "channel": "mood",
       "type": "long",
       "title": "스타벅스 감성 카페에서 3시간 | 눈 내리는 겨울 도심, 재즈 & 어쿠스틱 팝 | Cafe Jazz Playlist"
-    },
-    {
-      "id": "JUHTmzfNar8",
-      "channel": "mood",
-      "type": "long",
-      "title": "독일어로 부른 부치지 못한 편지 | Der unverschlossene Brief | 《겨울 나그네》 감성 바리톤 창작 가곡 · 독일어 특별판"
     },
     {
       "id": "qehwPfNZENs",
@@ -109,6 +109,12 @@
       "title": "바닥 모를 날, 나를 건져 올린 건 진혼곡이었다 | 우문우답 39 레퀴엠이 나를 구했다"
     },
     {
+      "id": "dDDTsSxZ150",
+      "channel": "love",
+      "type": "long",
+      "title": "아무도 부르지 않았는데 왜 화가 날까 | 장자 「빈 배」"
+    },
+    {
       "id": "XQSIi72xqfI",
       "channel": "love",
       "type": "long",
@@ -119,12 +125,6 @@
       "channel": "love",
       "type": "long",
       "title": "사랑을 떠나서 나라는 이유"
-    },
-    {
-      "id": "ff_u7ZlKkfM",
-      "channel": "love",
-      "type": "long",
-      "title": "부부의 인연은 업보를 청산하면 끝이 나는가"
     },
     {
       "id": "lFWIiMYLCoc",
