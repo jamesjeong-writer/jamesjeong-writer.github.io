@@ -120,6 +120,13 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(28px,4vw,40px);line-
 .forwhom b{display:block;color:var(--ink);font-weight:500}
 .stores{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 18px}
 .notice{font-size:15px;color:var(--ink-3);line-height:1.7;background:var(--bg);border-radius:10px;padding:14px 18px;margin:0}
+.toc{margin:22px 0;border:1px solid var(--line);border-radius:10px;padding:0 18px}
+.toc summary{cursor:pointer;padding:14px 0;font-weight:500;color:var(--ink)}
+.toc dl{margin:0;padding:0 0 16px}
+.toc dt{font-family:var(--serif);font-weight:600;color:var(--ink);margin-top:12px}
+.toc dd{margin:2px 0 0;font-size:16px;line-height:1.7;color:var(--ink-2);word-break:keep-all}
+.dl-box{margin:18px 0 0;border:1px solid var(--line);border-radius:10px;padding:18px}
+.book .dl-box p{margin:4px 0 14px;font-size:16px}
 .more-book{margin-top:56px;padding-top:28px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 18px}
 .more-book small{color:var(--ink-3);font-size:14px;letter-spacing:.1em}
 .more-book strong{font-family:var(--serif);font-weight:600;font-size:22px}
@@ -358,7 +365,9 @@ footer a{color:#E6D2AE}
     if (main.excerpt) h += '<blockquote class="forwhom">'+esc(main.excerpt)+'</blockquote>';
     if (main.upcoming) h += '<p class="chip">출간 준비 중</p>';
     else if (main.stores.length) h += '<div class="stores">'+main.stores.filter(function(s){return s.url}).map(function(s,i){return ext(s.url, esc(s.name)+'에서 구매하기', 'btn '+(i?'line':'dark'), 'buy-'+s.name)}).join('')+'</div>';
+    if (main.toc && main.toc.length) h += '<details class="toc"><summary>목차 펼쳐 보기</summary><dl>'+main.toc.map(function(t){return '<dt>'+esc(t.part)+'</dt><dd>'+t.items.map(esc).join(' · ')+'</dd>'}).join('')+'</dl></details>';
     if (main.notice) h += '<p class="notice">'+esc(main.notice)+'</p>';
+    if (main.download && main.download.url) h += '<div class="dl-box"><b>'+esc(main.download.title)+'</b><p>'+esc(main.download.text)+'</p><a class="btn line" href="'+esc(main.download.url)+'" download="관계의_경계와_회복_점검표.pdf">'+esc(main.download.label)+'</a></div>';
     h += '</div></article>';
   }
   rest.forEach(function(b){
