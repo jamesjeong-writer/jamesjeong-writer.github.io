@@ -61,6 +61,12 @@
       "title": "사막에 이런 곳이? 죽은 나무부터 사하라의 눈까지, 다섯 가지 흔적"
     },
     {
+      "id": "V0RA2aku3c0",
+      "channel": "mood",
+      "type": "short",
+      "title": "내 봄이었던 사람아… 함께 못 산 날은 빈 채로 둘게요 | 바리톤 창작 가곡"
+    },
+    {
       "id": "wcMuglNiV1s",
       "channel": "mood",
       "type": "short",
@@ -71,12 +77,6 @@
       "channel": "mood",
       "type": "short",
       "title": "조금만 더 켜 두길… 문을 열어 달라는 말, 끝내 하지 못하고 | 슈베르트 감성 창작 가곡"
-    },
-    {
-      "id": "ja83cJ5gv_E",
-      "channel": "mood",
-      "type": "short",
-      "title": "오, 나의 사랑이여… 한 사람의 눈빛에 머문 내 생이여 | 슈베르트 감성 창작 가곡"
     },
     {
       "id": "Jk83DaMmFHQ",
@@ -139,6 +139,12 @@
       "title": "아기 강아지가 이장님이 됐어요 🐾"
     },
     {
+      "id": "YvQjtKoD0R4",
+      "channel": "hodu",
+      "type": "long",
+      "title": "아기 강아지 이장님, 방석을 물고 장터에 갔어요 | 우리 마을 이장님은 호두 6화"
+    },
+    {
       "id": "N1Ac2Z6Dpfo",
       "channel": "hodu",
       "type": "long",
@@ -149,12 +155,6 @@
       "channel": "hodu",
       "type": "long",
       "title": "\"호두야, 그짝은 가지 말어!\" 아기 강아지 이장님은 장터 끝에서 무엇을 봤을까 … | 우리 마을 이장님은 호두 4화"
-    },
-    {
-      "id": "6ziUXgC6XaU",
-      "channel": "hodu",
-      "type": "long",
-      "title": "이장님 밥은 누가 줘? 할머니 셋의 밥 전쟁 | 우리 마을 이장님은 호두 3화"
     }
   ]
 }
