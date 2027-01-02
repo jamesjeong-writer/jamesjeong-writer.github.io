@@ -111,6 +111,7 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(28px,4vw,40px);line-
 .covers img:nth-child(2){left:100px;top:90px;transform:rotate(4deg)}
 .covers:hover img:nth-child(1){transform:rotate(-4deg) translateX(-8px)}
 .covers:hover img:nth-child(2){transform:rotate(6deg) translateX(10px)}
+.covers img:only-child,.covers:hover img:only-child{width:320px;height:auto;left:50%;transform:translateX(-50%)}
 .book h3{font-family:var(--serif);font-weight:700;font-size:clamp(26px,3.2vw,36px);line-height:1.4;margin:6px 0 4px}
 .book .subt{font-family:var(--serif);color:var(--gold);font-size:20px;margin:0 0 6px}
 .book .by{color:var(--ink-3);font-size:16px;margin:0 0 22px}
@@ -135,6 +136,7 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(28px,4vw,40px);line-
   .book{grid-template-columns:1fr;gap:36px}
   .covers{height:380px;max-width:340px;margin:0 auto;width:100%}
   .covers img{width:200px}
+  .covers img:only-child,.covers:hover img:only-child{width:256px}
   .covers img:nth-child(2){left:auto;right:0;top:70px}
 }
 
@@ -266,7 +268,7 @@ footer a{color:#E6D2AE}
       </div>
       <div class="hero-art">
         <div class="frame"><img src="img/hero-basket.webp" alt="햇살 드는 벽 앞, 들꽃과 털실과 편지가 담긴 바구니" width="1100" height="1375" fetchpriority="high"></div>
-        <a class="mini" href="#books" aria-label="대표 저서 보러 가기"><img src="img/cover-basket.webp" alt="대표 저서 표지" loading="lazy"></a>
+        <a class="mini" href="#books" aria-label="대표 저서 보러 가기"><img src="img/cover-padlock.webp" alt="대표 저서 표지" loading="lazy"></a>
       </div>
     </div>
   </section>
